@@ -1,0 +1,74 @@
+// knowledge_base.json - Core ingredient knowledge
+
+{
+  "ingredients": {
+    "maltodextrin": {
+      "category": "sweetener",
+      "glycemic_index": "110-130",
+      "concerns": ["blood_sugar_spike", "misleading_labeling"],
+      "purpose": "Bulking agent, sweetener, faster absorption",
+      "found_in": ["protein bars", "sports drinks", "processed foods"],
+      "alternatives": ["allulose", "monk fruit", "erythritol"],
+      "key_insight": "Despite being labeled 'sugar-free', spikes blood sugar faster than table sugar",
+      "uncertainty": "low"
+    },
+    "sodium_benzoate": {
+      "category": "preservative",
+      "concerns": ["benzene_formation", "hyperactivity"],
+      "purpose": "Prevents mold and bacterial growth",
+      "found_in": ["sodas", "sauces", "pickles"],
+      "risk_factors": "Can form benzene when combined with Vitamin C and exposed to heat/light",
+      "alternatives": ["potassium sorbate", "vitamin E", "rosemary extract"],
+      "key_insight": "Generally safe in small amounts, but daily high consumption may have effects",
+      "uncertainty": "moderate"
+    },
+    "red_40": {
+      "category": "artificial_color",
+      "chemical_name": "Allura Red AC",
+      "concerns": ["hyperactivity", "allergic_reactions"],
+      "purpose": "Makes food look red/pink for visual appeal",
+      "found_in": ["candies", "cereals", "drinks", "snacks"],
+      "banned_in": ["EU (requires warning)", "Norway", "Austria"],
+      "alternatives": ["beet juice", "paprika extract", "lycopene"],
+      "key_insight": "Purely cosmetic - adds no nutritional value, some studies link to behavioral issues in kids",
+      "uncertainty": "moderate"
+    },
+    "erythritol": {
+      "category": "sugar_alcohol",
+      "glycemic_index": "0",
+      "calories": "0.2 per gram",
+      "concerns": ["digestive_issues", "recent_heart_studies"],
+      "purpose": "Sugar replacement with no blood sugar impact",
+      "found_in": ["keto products", "sugar-free desserts"],
+      "key_insight": "Good for blood sugar control, but recent studies suggest cardiovascular concerns at high doses",
+      "uncertainty": "emerging"
+    },
+    "high_fructose_corn_syrup": {
+      "category": "sweetener",
+      "concerns": ["obesity", "insulin_resistance", "fatty_liver"],
+      "purpose": "Cheap sweetener that enhances flavor and extends shelf life",
+      "found_in": ["sodas", "processed foods", "baked goods"],
+      "key_insight": "Metabolized differently than glucose, linked to metabolic syndrome",
+      "controversy": "Industry claims it's equivalent to sugar, research suggests otherwise",
+      "uncertainty": "low"
+    },
+    "monosodium_glutamate": {
+      "category": "flavor_enhancer",
+      "common_name": "MSG",
+      "concerns": ["headaches", "flushing", "controversial"],
+      "purpose": "Enhances savory (umami) flavor",
+      "found_in": ["Chinese food", "chips", "soups", "processed meats"],
+      "natural_occurrence": "Found in tomatoes, cheese, mushrooms",
+      "key_insight": "Generally recognized as safe, but some people report sensitivity",
+      "uncertainty": "low for safety, high for individual reactions"
+    }
+    // ... add 20-30 more common ingredients
+  },
+  
+  "categories": {
+    "preservatives": ["sodium_benzoate", "potassium_sorbate", "bht", "bha"],
+    "artificial_colors": ["red_40", "yellow_5", "blue_1", "caramel_color"],
+    "sweeteners": ["maltodextrin", "hfcs", "erythritol", "aspartame", "stevia"],
+    "flavor_enhancers": ["msg", "natural_flavors", "artificial_flavors"]
+  }
+}
