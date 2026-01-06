@@ -42,5 +42,5 @@ if input_method == "💬 Type a question":
 if st.button("Analyze", type="primary"):
     with st.spinner("Analyzing ingredients..."):
         # Call AI here
-        response = analyzer.analyze_ingredients(ingredients_text)
+        response = analyzer.analyze(ingredients_text)
         st.markdown(response)
